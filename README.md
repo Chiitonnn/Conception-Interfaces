@@ -2,6 +2,11 @@
 
 Pour chaque écran : des frictions avec un correctif et la loi ergonomique associée, puis 3 risques d'accessibilité (WCAG 2.1 AA).
 
+**Lien Figma 4 feuilles: https://www.figma.com/design/jGdWahA03rzWn4h57mULvI/Sans-titre?node-id=0-1&p=f&t=mq3wMLy2Viyhpwgn-0**
+
+**Lien Figma Wireframes: https://www.figma.com/design/Pm9WWXUpRxmWofvNpgzG9O/Untitled?node-id=0-1&p=f&t=rvD3yyMnYs1pqAxr-0**
+
+
 ---
 
 ## A1 – ModelPulse (monitoring d'un modèle)
@@ -78,3 +83,26 @@ Pour chaque écran : des frictions avec un correctif et la loi ergonomique assoc
 1. **Clic accidentel** : on peut effacer une conversation en voulant envoyer un message, à cause de la position des boutons. Ajouter une confirmation avant suppression et espacer les cibles.
 2. **Clavier et labels** : barre de prompt chargée d'icônes sans texte, donc focus et ordre de tabulation à vérifier, et chaque icône doit avoir un label explicite.
 3. **Couleur** : le contraste du rouge est à vérifier (≥ 4,5:1) et l'information ne doit pas passer par la couleur seule.
+
+# TP — Wireframes du parcours
+
+# Cadrage MD
+
+## Persona 
+
+Data Analyste Junior / Auto-entrepreneur gérant son propre modèle voulant regarder avec simplicité les statistiques de son modèle de prévision des ventes sur un dashboard propre, fluide, clair et professionnel. Le but étant de récolter les informations les plus importantes le plus rapidement possible grâce à la mise en page avantageuse et donner la possiblité avec facilité de re entrainer le modèle suite à une alerte sur une période de données d'entrainement choisie.
+
+## Parcours 
+
+Vue d'ensemble : Camille voit que la précision (82 %) est sous l'objectif (90 %) et qu'une alerte « Drift détecté » est apparue.
+Alerte : elle comprend la cause (les données ont changé) et l'impact (de 92 % à 82 %).
+Action : elle choisit les données et lance le ré entraînement.
+Confirmation : elle voit que le réentraînement est lancé.
+Résultat : elle voit que le nouveau modèle atteint 91 %, puis revient à la vue d'ensemble sur le dashboard.
+
+## Critères de succès
+
+Rapidité : depuis la vue d'ensemble, on comprend en moins de 5 secondes qu'il y a un problème.
+Peu de clics : le réentraînement se lance en 3 clics.
+Compréhension : facile d'expliquer la cause de l'alerte.
+Pas d'erreur : chaque écran a un seul bouton principal, et on peut toujours revenir en arrière (Retour, Annuler)..
