@@ -1,6 +1,6 @@
 # TP1 – Audit d'interfaces
 
-Pour chaque écran : des frictions avec un correctif et la loi ergonomique associée, puis 3 risques d'accessibilité (WCAG 2.1 AA).
+Pour chaque écran : des frictions avec un correctif et la loi associée, puis 3 risques d'accessibilité.
 
 **Lien Figma 4 feuilles: https://www.figma.com/design/jGdWahA03rzWn4h57mULvI/Sans-titre?node-id=0-1&p=f&t=mq3wMLy2Viyhpwgn-0**
 
